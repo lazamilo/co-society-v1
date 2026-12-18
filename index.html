@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Co.Society · Sell properties before they exist</title>
+<meta name="description" content="Co.Society turns any space into a live, shared 3D experience in the browser.">
+<meta name="robots" content="noindex">
+<link rel="preload" href="assets/fonts/Cardo-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/HankenGrotesk-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/loft-dark-lounge.jpg" as="image">
+<link rel="stylesheet" href="css/system.css?v=9">
+<link rel="stylesheet" href="css/site.css?v=9">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arr" viewBox="0 0 16 16"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="play" viewBox="0 0 16 16"><path d="M5 3.2v9.6L12.6 8z" fill="currentColor"/></symbol>
+  <symbol id="plan" viewBox="0 0 120 80"><g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"><path d="M6 6h108v68H6z" stroke-width="2"/><path d="M6 42h34M40 6v22M40 36v38M40 50h30M70 50v24M70 6v30M86 50h28M92 50v24"/><path d="M40 28a8 8 0 0 1 8 8M70 36a8 8 0 0 0 8 8" stroke-width=".8"/><rect x="12" y="12" width="20" height="14" rx="1" stroke-width=".7"/><rect x="50" y="12" width="12" height="8" rx="1" stroke-width=".7"/><rect x="78" y="14" width="30" height="16" rx="2" stroke-width=".7"/><circle cx="56" cy="62" r="5" stroke-width=".7"/><rect x="96" y="56" width="12" height="12" rx="1" stroke-width=".7"/></g></symbol>
+</svg>
+<!-- Refraction filters for the liquid glass are added here by main.js -->
+<svg id="lg-defs" width="0" height="0" style="position:absolute" aria-hidden="true"><defs></defs></svg>
+
+<!-- Announcement bar -->
+<div class="announce">
+  <a href="https://calendly.com/mattias-cosociety/30min">Meet your buyers inside the space. Live webcam viewings, now in every Co.Society platform. <span>Book a demo</span></a>
+</div>
+
+<header class="nav" id="nav">
+  <div class="nav__bar">
+    <nav class="nav__left" aria-label="Main">
+      <a href="#spaces">Spaces</a>
+      <a href="#mission">Platform</a>
+      <a href="#live">Live cases</a>
+      <a href="#studio">Co.Studio</a>
+    </nav>
+    <a class="nav__logo" href="#top" aria-label="Co.Society home"><img src="assets/logo-cosociety.svg" alt="Co.Society"></a>
+    <div class="nav__right">
+      <a href="https://dashboard.cosociety.io/app/autologin">Log in</a>
+      <a class="nav__cta lg lg-press" href="https://calendly.com/mattias-cosociety/30min">Book a demo</a>
+    </div>
+    <button class="nav__burger" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+  <a href="#spaces">Spaces</a><a href="#mission">Platform</a><a href="#live">Live cases</a><a href="#studio">Co.Studio</a>
+  <a href="https://dashboard.cosociety.io/app/autologin">Log in</a>
+  <a class="btn btn--ring" href="https://calendly.com/mattias-cosociety/30min">Book a demo</a>
+</div>
+
+<main id="top">
+
+  <!-- 1 · Hero -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero__media"><img src="assets/img/loft-dark-lounge.jpg" alt="Warm walnut lounge rendered in Co.Society"></div>
+    <div class="hero__shade"></div>
+
+    <div class="hero__copy">
+      <h1 class="t-hero hero__title" data-split>Sell properties before they exist.</h1>
+      <p class="hero__lede">Co.Society turns any space into a live, shared 3D experience, directly in the browser. No downloads. No friction. Just presence.</p>
+      <div class="hero__ctas">
+        <a class="btn lg lg-press" href="https://calendly.com/mattias-cosociety/30min">Book a demo</a>
+        <button class="ulink" type="button" data-film><svg class="arr"><use href="#play"/></svg>See it in action</button>
+      </div>
+    </div>
+
+
+    <button class="spot" style="left:72%;top:46%" type="button" aria-label="Walnut wall panelling"><i></i><span class="lg">Walnut panelling, oiled</span></button>
+  </section>
+
+  <!-- 2 · Intro -->
+  <section class="intro" id="spaces">
+    <h2 class="t-1 intro__title">The 3D platform built for real estate sales and marketing.</h2>
+    <p class="intro__body">From scanned existing spaces to photorealistic off-plan visualisations. Give buyers the experience of being there, from anywhere.</p>
+  </section>
+
+  <!-- 3 · Live cases carousel -->
+  <section class="live-row" id="live">
+    <div class="row__head">
+      <h2 class="t-2">Live spaces you can walk today</h2>
+      <div class="row__ctrl">
+        <button class="row__btn lg lg--milk lg-press" type="button" data-row="-1" aria-label="Previous"><svg class="arr" style="transform:scaleX(-1)"><use href="#arr"/></svg></button>
+        <button class="row__btn lg lg--milk lg-press" type="button" data-row="1" aria-label="Next"><svg class="arr"><use href="#arr"/></svg></button>
+      </div>
+    </div>
+    <div class="row" id="row">
+      <article class="card">
+        <figure><img src="assets/img/villa-exterior.jpg" alt="" loading="lazy"><span class="card__chip lg lg--smoke"><i></i>3 viewing</span></figure>
+        <h3>Villa Lindhagen</h3><p>Off-plan residence · 412 visits</p><a class="ulink" href="https://calendly.com/mattias-cosociety/30min">Step inside</a>
+      </article>
+      <article class="card">
+        <figure><img src="assets/img/venue-hall.jpg" alt="" loading="lazy"><span class="card__chip lg lg--smoke"><i></i>Live</span></figure>
+        <h3>Hall Nineteen</h3><p>Event venue · 188 visits</p><a class="ulink" href="https://calendly.com/mattias-cosociety/30min">Step inside</a>
+      </article>
+      <article class="card">
+        <figure><img src="assets/img/lounge-gallery.webp" alt="" loading="lazy"></figure>
+        <h3>The Gallery Suite</h3><p>Hotel suite · 96 visits</p><a class="ulink" href="https://calendly.com/mattias-cosociety/30min">Step inside</a>
+      </article>
+      <article class="card">
+        <figure><img src="assets/img/villa-stone.webp" alt="" loading="lazy"><span class="card__chip lg lg--smoke"><i></i>2 viewing</span></figure>
+        <h3>Casa Arenisca</h3><p>Desert villa · Pre-sale · 9 units</p><a class="ulink" href="https://calendly.com/mattias-cosociety/30min">Step inside</a>
+      </article>
+      <article class="card">
+        <figure><img src="assets/img/kitchen-marble.webp" alt="" loading="lazy"><span class="card__chip lg lg--smoke"><i></i>Live</span></figure>
+        <h3>Marmor Residence</h3><p>Off-plan apartment · 74 visits</p><a class="ulink" href="https://calendly.com/mattias-cosociety/30min">Step inside</a>
+      </article>
+      <article class="card">
+        <figure><img src="assets/img/coastal-long-room.webp" alt="" loading="lazy"></figure>
+        <h3>Shore House</h3><p>Coastal residence · 230 visits</p><a class="ulink" href="https://calendly.com/mattias-cosociety/30min">Step inside</a>
+      </article>
+    </div>
+  </section>
+
+
+  <!-- 3b · Keyhole: a keyhole grows to reveal the room as you scroll -->
+  <section class="walk" aria-label="Step inside">
+    <div class="walk__pin">
+      <h2 class="t-hero walk__title"><span>Step inside</span> <span>before it’s built.</span></h2>
+      <!-- Bronze keyhole surround: thin metal rim plus a soft inner shadow for depth. Follows the keyhole as it grows. -->
+      <svg class="walk__rim" aria-hidden="true">
+        <defs>
+          <linearGradient id="khBronze" gradientUnits="userSpaceOnUse" x1="-1.6" y1="-1.2" x2="1.6" y2="5">
+            <stop offset="0" stop-color="#2b2119"/><stop offset=".18" stop-color="#8b6c50"/><stop offset=".3" stop-color="#e6d3bc"/>
+            <stop offset=".42" stop-color="#7d5f45"/><stop offset=".6" stop-color="#2f241b"/><stop offset=".78" stop-color="#a88a6c"/><stop offset="1" stop-color="#4d4032"/>
+            <animateTransform attributeName="gradientTransform" type="translate" values="-.6 -1; .6 1; -.6 -1" dur="9s" repeatCount="indefinite"/>
+          </linearGradient>
+          <clipPath id="khInside" clipPathUnits="userSpaceOnUse"><path d="M .62 .785 A 1 1 0 1 0 -.62 .785 Q -.47 .95 -.48 1.2 L -1.42 4.62 Q -1.5 4.9 -1.22 4.9 L 1.22 4.9 Q 1.5 4.9 1.42 4.62 L .48 1.2 Q .47 .95 .62 .785 Z"/></clipPath>
+        </defs>
+        <g class="walk__rimG">
+          <g clip-path="url(#khInside)" fill="none" stroke="#120d09" vector-effect="non-scaling-stroke">
+            <path d="M .62 .785 A 1 1 0 1 0 -.62 .785 Q -.47 .95 -.48 1.2 L -1.42 4.62 Q -1.5 4.9 -1.22 4.9 L 1.22 4.9 Q 1.5 4.9 1.42 4.62 L .48 1.2 Q .47 .95 .62 .785 Z" stroke-width="44" stroke-opacity=".08" vector-effect="non-scaling-stroke"/>
+            <path d="M .62 .785 A 1 1 0 1 0 -.62 .785 Q -.47 .95 -.48 1.2 L -1.42 4.62 Q -1.5 4.9 -1.22 4.9 L 1.22 4.9 Q 1.5 4.9 1.42 4.62 L .48 1.2 Q .47 .95 .62 .785 Z" stroke-width="26" stroke-opacity=".12" vector-effect="non-scaling-stroke"/>
+            <path d="M .62 .785 A 1 1 0 1 0 -.62 .785 Q -.47 .95 -.48 1.2 L -1.42 4.62 Q -1.5 4.9 -1.22 4.9 L 1.22 4.9 Q 1.5 4.9 1.42 4.62 L .48 1.2 Q .47 .95 .62 .785 Z" stroke-width="12" stroke-opacity=".2" vector-effect="non-scaling-stroke"/>
+          </g>
+          <path d="M .62 .785 A 1 1 0 1 0 -.62 .785 Q -.47 .95 -.48 1.2 L -1.42 4.62 Q -1.5 4.9 -1.22 4.9 L 1.22 4.9 Q 1.5 4.9 1.42 4.62 L .48 1.2 Q .47 .95 .62 .785 Z" fill="none" stroke="url(#khBronze)" stroke-width="9" vector-effect="non-scaling-stroke"/>
+          <path d="M .62 .785 A 1 1 0 1 0 -.62 .785 Q -.47 .95 -.48 1.2 L -1.42 4.62 Q -1.5 4.9 -1.22 4.9 L 1.22 4.9 Q 1.5 4.9 1.42 4.62 L .48 1.2 Q .47 .95 .62 .785 Z" fill="none" stroke="#f4e6d4" stroke-opacity=".45" stroke-width=".8" vector-effect="non-scaling-stroke"/>
+        </g>
+      </svg>
+      <div class="walk__room">
+        <div class="walk__layer">
+          <img src="assets/img/living-arches.webp" alt="Living room with arched windows, rendered in Co.Society">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3c · Voices and clients: a quiet text break between two full-bleed images -->
+  <section class="voices" aria-label="What clients say">
+    <div class="voices__quotes" aria-live="polite">
+      <figure class="quote is-on">
+        <blockquote class="t-1">“We sold eleven of fourteen apartments before the foundation was poured. Buyers had already walked every room.”</blockquote>
+        <figcaption><b>Head of Sales</b> · Residential developer, Stockholm</figcaption>
+      </figure>
+      <figure class="quote">
+        <blockquote class="t-1">“Clients book the venue from another continent. They walk the hall with us on a call and sign the same week.”</blockquote>
+        <figcaption><b>Commercial Director</b> · Event venue group</figcaption>
+      </figure>
+      <figure class="quote">
+        <blockquote class="t-1">“The buyers who reach us now already know the space. Fewer viewings, better conversations, faster decisions.”</blockquote>
+        <figcaption><b>Partner</b> · Luxury brokerage</figcaption>
+      </figure>
+    </div>
+    <div class="voices__dots" role="tablist" aria-label="Choose a quote">
+      <button type="button" class="is-on" aria-label="Quote 1"></button>
+      <button type="button" aria-label="Quote 2"></button>
+      <button type="button" aria-label="Quote 3"></button>
+    </div>
+    <hr class="hair voices__hair">
+    <div class="clients" aria-label="Clients">
+      <span class="serif">Hagastaden</span>
+      <span class="sans">Nordvik</span>
+      <span class="serif">Aurum Estates</span>
+      <span class="sans">Salt &amp; Stone</span>
+      <span class="serif">Meridian Living</span>
+      <span class="sans">Ekberg Group</span>
+      <span class="serif">Halden</span>
+    </div>
+  </section>
+
+  <!-- 4 · Platform statement: a swarm of glass-framed spaces assembles around the message as you scroll.
+       Click a space, or a feature below, to bring it into focus. -->
+  <section class="banner banner--swarm" id="mission">
+    <div class="swarm__glow" aria-hidden="true"></div>
+    <div class="swarm" aria-label="Spaces built in Co.Society">
+      <button class="sw" type="button" style="--x:12;--y:18;--w:210;--ar:4/3;--d:0.7" data-title="Loft 31" data-meta="Existing · 96 visits" data-src="assets/img/loft-dark-lounge.jpg"><span class="sw__in lg"><img src="assets/img/loft-dark-lounge.jpg" alt="Loft 31" loading="lazy"></span></button>
+      <button class="sw" type="button" style="--x:29;--y:8;--w:140;--ar:1/1;--d:0.4" data-title="The Gallery Suite" data-meta="Hotel suite" data-src="assets/img/lounge-gallery.webp"><span class="sw__in lg"><img src="assets/img/lounge-gallery.webp" alt="The Gallery Suite" loading="lazy"></span></button>
+      <button class="sw" type="button" style="--x:47;--y:6;--w:160;--ar:16/10;--d:0.55" data-title="Villa Lindhagen" data-meta="Off-plan · 4 homes" data-src="assets/img/villa-concrete.webp"><span class="sw__in lg"><img src="assets/img/villa-concrete.webp" alt="Villa Lindhagen" loading="lazy"></span></button>
+      <button class="sw" type="button" style="--x:65;--y:10;--w:120;--ar:4/5;--d:0.35" data-title="Atrium House" data-meta="Off-plan" data-src="assets/img/atrium-stair.webp"><span class="sw__in lg"><img src="assets/img/atrium-stair.webp" alt="Atrium House" loading="lazy"></span></button>
+      <button class="sw" type="button" style="--x:83;--y:15;--w:210;--ar:4/3;--d:0.8" data-title="Oak Lounge" data-meta="Showroom" data-src="assets/img/lounge-oak.webp"><span class="sw__in lg"><img src="assets/img/lounge-oak.webp" alt="Oak Lounge" loading="lazy"></span></button>
+      <button class="sw" type="button" style="--x:92;--y:58;--w:140;--ar:3/4;--d:0.5" data-title="Marmor Residence" data-meta="Off-plan apartment" data-src="assets/img/kitchen-marble.webp"><span class="sw__in lg"><img src="assets/img/kitchen-marble.webp" alt="Marmor Residence" loading="lazy"></span></button>
+      <button class="sw" type="button" style="--x:5;--y:46;--w:150;--ar:3/4;--d:0.45" data-title="Hall Nineteen" data-meta="Event venue" data-src="assets/img/venue-hall.jpg"><span class="sw__in lg"><img src="assets/img/venue-hall.jpg" alt="Hall Nineteen" loading="lazy"></span></button>
+      <button class="sw" type="button" style="--x:14;--y:68;--w:200;--ar:4/3;--d:0.9" data-title="Casa Arenisca" data-meta="Desert villa · Pre-sale" data-src="assets/img/villa-stone.webp"><span class="sw__in lg"><img src="assets/img/villa-stone.webp" alt="Casa Arenisca" loading="lazy"></span></button>
+      <button class="sw" type="button" style="--x:29;--y:89;--w:120;--ar:1/1;--d:0.4" data-title="Palm House" data-meta="Residential" data-src="assets/img/interior-palm-living.jpg"><span class="sw__in lg"><img src="assets/img/interior-palm-living.jpg" alt="Palm House" loading="lazy"></span></button>
+      <button class="sw" type="button" style="--x:46;--y:93;--w:120;--ar:4/3;--d:0.3" data-title="Co.Studio render" data-meta="Enhanced render" data-src="assets/img/studio-after.jpg"><span class="sw__in lg"><img src="assets/img/studio-after.jpg" alt="Co.Studio render" loading="lazy"></span></button>
+      <button class="sw" type="button" style="--x:66;--y:89;--w:160;--ar:16/10;--d:0.6" data-title="Skyline Penthouse" data-meta="Off-plan · 1 home" data-src="assets/img/hero-penthouse-dusk.jpg"><span class="sw__in lg"><img src="assets/img/hero-penthouse-dusk.jpg" alt="Skyline Penthouse" loading="lazy"></span></button>
+      <button class="sw" type="button" style="--x:84;--y:79;--w:190;--ar:4/3;--d:0.85" data-title="Nordic Living" data-meta="Existing home" data-src="assets/img/living-scandi.jpg"><span class="sw__in lg"><img src="assets/img/living-scandi.jpg" alt="Nordic Living" loading="lazy"></span></button>
+      <button class="sw" type="button" style="--x:96;--y:32;--w:110;--ar:1/1;--d:0.5" data-title="Highrise Office" data-meta="Office · 31st floor" data-src="assets/img/loft-highrise-day.jpg"><span class="sw__in lg"><img src="assets/img/loft-highrise-day.jpg" alt="Highrise Office" loading="lazy"></span></button>
+      <button class="sw" type="button" style="--x:84;--y:40;--w:110;--ar:1/1;--d:0.35" data-title="Shore House" data-meta="Seaside home" data-src="assets/img/coastal-long-room.webp"><span class="sw__in lg"><img src="assets/img/coastal-long-room.webp" alt="Shore House" loading="lazy"></span></button>
+    </div>
+    <div class="banner__copy">
+      <h2 class="t-hero banner__title"><span>The sales tool that turns</span> <span>browsers into buyers.</span></h2>
+      <p class="banner__body">The world’s first true-to-life 3D sales platform. Step inside any space, alone or together with a sales rep, in real time, from anywhere.</p>
+      <a class="btn lg lg--milk lg-press banner__cta" href="https://calendly.com/mattias-cosociety/30min">Book a demo <svg class="arr"><use href="#arr"/></svg></a>
+    </div>
+
+    <div class="focus" aria-hidden="true">
+      <div class="focus__frame lg lg--smoke" role="dialog" aria-label="Space in focus">
+        <div class="focus__media"><img class="focus__img" src="assets/img/hero-penthouse-dusk.jpg" alt=""></div>
+    <div class="scenes" aria-live="polite">
+      <div class="scene is-on" data-scene="0">
+        <span class="pin" style="left:20%;top:72%"><i></i><b class="lg lg--smoke">Living room</b></span>
+        <span class="pin" style="left:44%;top:67%"><i></i><b class="lg lg--smoke">Dining</b></span>
+        <span class="pin" style="left:76%;top:52%"><i></i><b class="lg lg--smoke">Fireplace wall</b></span>
+      </div>
+      <div class="scene scene--tour" data-scene="1">
+        <div class="tiles">
+          <figure class="lg lg--smoke"><img src="assets/img/cam-anna.jpg" alt=""><figcaption>Anna, sales</figcaption></figure>
+          <figure class="lg lg--smoke"><img src="assets/img/cam-marc.jpg" alt=""><figcaption>Marc, buyer</figcaption></figure>
+        </div>
+        <span class="cursor" style="left:64%;top:70%"><svg viewBox="0 0 16 16"><path d="M2 1l11 6.5-5 1.2-2.2 4.8z"/></svg><b class="lg lg--smoke">Anna: original oak floor</b></span>
+      </div>
+      <div class="scene scene--stats" data-scene="2">
+        <div class="score lg lg--smoke">
+          <p class="score__top"><span>Visit score</span><span>Marc J.</span></p>
+          <p class="score__num serif">86</p>
+          <dl><div><dt>Time inside</dt><dd>14 min</dd></div><div><dt>Rooms seen</dt><dd>9 of 11</dd></div><div><dt>Longest stop</dt><dd>Kitchen</dd></div></dl>
+        </div>
+      </div>
+      <div class="scene scene--share" data-scene="3">
+        <div class="link lg lg--smoke">
+          <svg viewBox="0 0 32 32"><path d="M13 19 19 13 M10 15l-3 3a4.2 4.2 0 0 0 6 6l3-3 M22 17l3-3a4.2 4.2 0 0 0-6-6l-3 3"/></svg>
+          <span>cosociety.io/s/marmor-residence</span>
+          <button type="button" class="link__copy">Copy link</button>
+        </div>
+        <p class="link__note">Opens on phone, tablet and desktop. No app, no download.</p>
+      </div>
+    </div>
+        <p class="focus__cap lg lg--smoke"><b class="focus__title">Skyline Penthouse</b><span class="focus__meta">Off-plan</span></p>
+        <button class="focus__close lg lg--smoke lg-press" type="button" aria-label="Close">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · How it works, editorial collage -->
+  <section class="collage" id="works">
+    <div class="collage__head">
+      <h2 class="t-1">From scan to sale in three steps.</h2>
+      <p>Just send a floor plan, CAD or a few photos. Everything else is automated.</p>
+    </div>
+    <div class="collage__grid">
+      <figure class="cl cl--a">
+        <div class="cl__img"><img src="assets/img/villa-concrete.webp" alt="Villa facade being captured" loading="lazy" data-inner></div>
+        <figcaption><b>1. Capture or upload</b><span>Scan an existing space, or send a floor plan, CAD or photos. We handle the rest.</span></figcaption>
+      </figure>
+      <figure class="cl cl--b">
+        <div class="cl__img"><img src="assets/img/atrium-stair.webp" alt="Double-height atrium with stair, rendered as a live 3D space" loading="lazy" data-inner></div>
+        <figcaption><b>2. We build the experience</b><span>Your space becomes a live, browser-based 3D world in your brand.</span></figcaption>
+      </figure>
+      <figure class="cl cl--c">
+        <div class="cl__img">
+          <img src="assets/img/lounge-oak.webp" alt="Oak lounge shared with a client" loading="lazy" data-inner>
+          <div class="cl__chip lg lg--smoke"><span class="live"><i></i>2 viewing</span><span>cosociety.io/s/loft-31</span></div>
+        </div>
+        <figcaption><b>3. Share and sell</b><span>One link. Clients walk through alone or together. Clips, renders and floor plans included.</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 8 · Co.Studio -->
+  <section class="studio" id="studio">
+    <div class="compare" data-compare style="--pos:52%">
+      <img src="assets/img/studio-before.jpg" alt="Raw capture" class="compare__before" loading="lazy">
+      <img src="assets/img/studio-after.jpg" alt="Enhanced render" class="compare__after" loading="lazy">
+      <div class="compare__handle"><span class="lg"><svg viewBox="0 0 24 24"><path d="M9 6 3 12l6 6M15 6l6 6-6 6"/></svg></span></div>
+      <span class="compare__tag compare__tag--l lg lg--smoke">Before</span>
+      <span class="compare__tag compare__tag--r lg lg--smoke">After</span>
+      <input type="range" min="0" max="100" value="52" aria-label="Drag to compare before and after">
+    </div>
+    <div class="studio__copy">
+      <h2 class="t-1">Capture. Enhance. Create.</h2>
+      <p class="studio__body">Every space on the platform becomes a production-ready asset. Cinematic reels, twilight renders and social clips, exported straight from the dashboard. No agency, no extra invoice.</p>
+      <ul class="studio__list">
+        <li><h3>AI-powered visual enhancement</h3><p>From raw to refined in seconds.</p></li>
+        <li><h3>Export-ready for every platform</h3><p>Instagram, LinkedIn, print.</p></li>
+        <li><h3>No extra cost</h3><p>Already part of your platform.</p></li>
+      </ul>
+      <a class="btn btn--ring" href="https://calendly.com/mattias-cosociety/30min">Book a demo <svg class="arr"><use href="#arr"/></svg></a>
+      <div class="proof" aria-label="Results that matter">
+        <p class="proof__title">Results that matter, based on platform data.</p>
+        <dl class="proof__row">
+          <div><dt><b class="serif" data-count="43" data-suffix="%">0%</b></dt><dd>Higher engagement</dd></div>
+          <div><dt><b class="serif" data-count="55" data-suffix="%">0%</b></dt><dd>More qualified leads</dd></div>
+          <div><dt><b class="serif" data-count="4" data-suffix="×">0×</b></dt><dd>Faster decisions</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 · Platform: a clickable dashboard. Spaces, Unit selector, Meetings and Analytics. -->
+  <section class="platform" id="platform">
+    <div class="platform__head">
+      <h2 class="t-1">Control every space from one platform.</h2>
+      <p>Spaces, units, live meetings and analytics in one dashboard, on desktop and mobile. Click around, it works.</p>
+    </div>
+    <div class="platform__stage">
+      <img class="platform__bg" src="assets/img/interior-palm-living.jpg" alt="" loading="lazy" aria-hidden="true">
+      <div class="dash lg lg--smoke" id="dash">
+        <aside class="dash__side">
+          <img src="assets/logo-cosociety.svg" alt="" class="dash__logo">
+          <nav class="dash__nav" aria-label="Dashboard">
+            <button type="button" data-go="spaces" class="is-on">Spaces</button>
+            <button type="button" data-go="units">Unit selector</button>
+            <button type="button" data-go="meet">Meetings</button>
+            <button type="button" data-go="analytics">Analytics</button>
+          </nav>
+          <p class="dash__note">Example data and a fictional project.</p>
+        </aside>
+
+        <div class="dash__main">
+
+          <!-- Spaces -->
+          <section class="view is-on" data-view="spaces" aria-label="Spaces">
+            <div class="dash__bar"><b>Spaces</b><button type="button" class="dash__new">New space</button></div>
+            <div class="dash__cards">
+              <button type="button" class="space" data-go="units"><img src="assets/img/villa-concrete.webp" alt="" loading="lazy"><span><b>Villa Lindhagen</b><small>Off-plan · 4 homes · 412 visits</small></span><em>Open units</em></button>
+              <button type="button" class="space" data-go="meet" data-room="1"><img src="assets/img/venue-hall.jpg" alt="" loading="lazy"><span><b>Hall Nineteen</b><small>Venue · 188 visits</small></span><em>Join live</em></button>
+              <button type="button" class="space" data-go="meet" data-room="2"><img src="assets/img/loft-highrise-day.jpg" alt="" loading="lazy"><span><b>Loft 31</b><small>Existing · 96 visits</small></span><em>Join live</em></button>
+            </div>
+            <div class="dash__lower">
+              <button type="button" class="dash__chart" data-go="analytics">
+                <span class="dash__chartHead"><b>Engagement</b><span>Last 30 days</span></span>
+                <svg viewBox="0 0 400 120" preserveAspectRatio="none"><defs><linearGradient id="ar" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e9d3bf" stop-opacity=".35"/><stop offset="1" stop-color="#e9d3bf" stop-opacity="0"/></linearGradient></defs><path d="M0 96 C40 90 60 70 100 74 S160 50 200 56 S260 30 300 36 S360 16 400 12 V120 H0Z" fill="url(#ar)"/><path class="dash__line" d="M0 96 C40 90 60 70 100 74 S160 50 200 56 S260 30 300 36 S360 16 400 12" fill="none" stroke="#e9d3bf" stroke-width="1.5"/></svg>
+              </button>
+              <div class="dash__meet">
+                <div class="dash__chartHead"><b>Next meeting</b><span>14:30</span></div>
+                <div class="dash__who"><img src="assets/img/face-marc.jpg" alt=""><p>Marc J.<br><small>Villa Lindhagen · A-201</small></p></div>
+                <button type="button" class="dash__join" data-go="meet" data-room="0">Join in 3D</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- Unit selector -->
+          <section class="view" data-view="units" aria-label="Unit selector">
+            <div class="units">
+              <div class="units__stage" id="unitStage">
+                <img class="units__blur" src="assets/img/villa-concrete.webp" alt="" aria-hidden="true">
+                <div class="units__pic" id="unitPic">
+                  <img src="assets/img/villa-concrete.webp" alt="Villa Lindhagen, front facade">
+                  <svg viewBox="0 0 904 1200" preserveAspectRatio="none" aria-label="Homes on the facade">
+                    <polygon class="unit" data-unit="A-201" points="313,548 540,490 540,617 313,656" tabindex="0" role="button" aria-label="A-201"/>
+                    <polygon class="unit" data-unit="A-202" points="540,490 904,388 904,566 540,617" tabindex="0" role="button" aria-label="A-202"/>
+                    <polygon class="unit" data-unit="A-101" points="398,750 670,727 670,944 398,940" tabindex="0" role="button" aria-label="A-101"/>
+                    <polygon class="unit" data-unit="A-102" points="670,727 904,702 904,956 670,950" tabindex="0" role="button" aria-label="A-102"/>
+                  </svg>
+                </div>
+                <div class="units__proj"><b>Villa Lindhagen</b><small>4 homes · 2 available</small></div>
+                <div class="units__dir" role="tablist" aria-label="Facade">
+                  <button type="button" class="is-on">West</button><button type="button">South</button><button type="button">East</button>
+                </div>
+                <div class="units__legend"><span><i class="s-av"></i>Available</span><span><i class="s-re"></i>Reserved</span><span><i class="s-so"></i>Sold</span></div>
+                <div class="units__filters"><span>Rooms</span><span>Floor</span><span>Price</span></div>
+                <div class="units__pop" id="unitPop">
+                  <svg viewBox="0 0 120 80" class="plan plan--mini" aria-hidden="true"><use href="#plan"/></svg>
+                  <div><b data-f="id">A-201</b><span class="pill" data-f="status">Available</span>
+                    <dl><dt>Rooms</dt><dd data-f="rooms">4 rooms</dd><dt>Living area</dt><dd data-f="area">128 m²</dd><dt>Price</dt><dd data-f="price">11 900 000 SEK</dd></dl>
+                    <button type="button" class="units__popGo" data-go="meet" data-room="0">Step inside <svg class="arr"><use href="#arr"/></svg></button>
+                  </div>
+                </div>
+              </div>
+              <aside class="units__panel">
+                <div class="units__title"><b data-f="id">A-201</b><span class="pill" data-f="status">Available</span></div>
+                <dl class="units__rows">
+                  <dt>Type</dt><dd data-f="type">Apartment</dd>
+                  <dt>Rooms</dt><dd data-f="rooms">4 rooms</dd>
+                  <dt>Living area</dt><dd data-f="area">128 m²</dd>
+                  <dt>Floor</dt><dd data-f="floor">2 of 2</dd>
+                </dl>
+                <p class="units__label">Floor plan</p>
+                <div class="units__plan"><svg viewBox="0 0 120 80" class="plan" aria-hidden="true"><use href="#plan"/></svg></div>
+                <div class="units__thumbs" data-f="thumbs"></div>
+                <div class="units__ctas">
+                  <button type="button" class="units__go" data-go="meet" data-room="0">Step inside <svg class="arr"><use href="#arr"/></svg></button>
+                  <a class="units__agent" href="mailto:sales@cosociety.io">Contact agent</a>
+                </div>
+              </aside>
+            </div>
+          </section>
+
+          <!-- Meeting inside the space -->
+          <section class="view" data-view="meet" aria-label="Live meeting">
+            <div class="meet">
+              <img class="meet__room" id="meetRoom" src="assets/img/living-arches.webp" alt="">
+              <div class="meet__chip"><span class="live"><i></i>Live</span><span id="meetName">Villa Lindhagen · Living room</span></div>
+              <div class="meet__cursor" id="meetCursor"><svg viewBox="0 0 16 16"><path d="M2 1.5 13 7 8 8.5 6 14z"/></svg><span>Anna</span></div>
+              <aside class="meet__people">
+                <div class="meet__peopleHead"><b>4 participants</b></div>
+                <div class="cam is-talking"><img src="assets/img/cam-anna.jpg" alt=""><span>Anna</span><i class="mic"></i></div>
+                <div class="cam"><img src="assets/img/cam-marc.jpg" alt=""><span>Marc</span><i class="mic"></i></div>
+                <div class="cam"><img src="assets/img/cam-daniel.jpg" alt=""><span>Daniel</span><i class="mic"></i></div>
+                <div class="cam"><img src="assets/img/cam-sara.jpg" alt=""><span>Sara</span><i class="mic"></i></div>
+              </aside>
+              <div class="meet__views">
+                <button type="button" data-room-step="-1" aria-label="Previous view"><svg class="arr" style="transform:scaleX(-1)"><use href="#arr"/></svg></button>
+                <span id="meetCount">View 01 · 1 of 5</span>
+                <button type="button" data-room-step="1" aria-label="Next view"><svg class="arr"><use href="#arr"/></svg></button>
+              </div>
+              <div class="meet__tools">
+                <button type="button" aria-label="Microphone"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+                <button type="button" aria-label="Camera"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3z"/></svg></button>
+                <button type="button" class="meet__leave" data-go="spaces">Leave</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- Analytics -->
+          <section class="view" data-view="analytics" aria-label="Analytics">
+            <div class="dash__bar"><b>Analytics</b><span class="dash__range">Villa Lindhagen · Last 30 days</span></div>
+            <div class="kpis">
+              <div><small>Visits</small><b>1 284</b><em>+18%</em></div>
+              <div><small>Average time inside</small><b>11 min 40 s</b><em>+6%</em></div>
+              <div><small>Guided meetings</small><b>63</b><em>+24%</em></div>
+              <div><small>Qualified leads</small><b>37</b><em>+11%</em></div>
+            </div>
+            <div class="dash__lower dash__lower--an">
+              <div class="dash__chart">
+                <span class="dash__chartHead"><b>Visits per day</b><span>Mar 1 to Mar 30</span></span>
+                <svg viewBox="0 0 400 140" preserveAspectRatio="none"><defs><linearGradient id="ar2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e9d3bf" stop-opacity=".3"/><stop offset="1" stop-color="#e9d3bf" stop-opacity="0"/></linearGradient></defs><path d="M0 120 C30 112 50 96 80 100 S130 70 160 78 S210 52 240 60 S290 30 320 40 S370 18 400 14 V140 H0Z" fill="url(#ar2)"/><path class="dash__line" d="M0 120 C30 112 50 96 80 100 S130 70 160 78 S210 52 240 60 S290 30 320 40 S370 18 400 14" fill="none" stroke="#e9d3bf" stroke-width="1.5"/></svg>
+              </div>
+              <div class="dash__meet">
+                <div class="dash__chartHead"><b>Most visited rooms</b></div>
+                <ul class="bars">
+                  <li><span>Living room</span><i style="--w:92%"></i></li>
+                  <li><span>Kitchen</span><i style="--w:74%"></i></li>
+                  <li><span>Terrace</span><i style="--w:61%"></i></li>
+                  <li><span>Main suite</span><i style="--w:48%"></i></li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 · Closing -->
+  <section class="close" aria-label="Get started">
+    <div class="close__media"><img src="assets/img/living-scandi.jpg" alt="Calm living room in natural light" loading="lazy" data-parallax></div>
+    <div class="close__shade"></div>
+    <div class="close__copy">
+      <h2 class="t-hero close__title"><span>Ready to let your spaces</span> <span>sell themselves?</span></h2>
+      <p>Join the companies using Co.Society to close deals faster.</p>
+      <div class="close__ctas">
+        <a class="btn lg lg-press" href="https://calendly.com/mattias-cosociety/30min">Book a demo</a>
+        <a class="ulink" href="mailto:sales@cosociety.io">Get in touch</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot__top">
+    <div class="foot__intro">
+      <h3 class="t-2">Book a 30 minute demo</h3>
+      <p>See a live space with your own project in mind. We will walk you through it, inside.</p>
+      <a class="btn lg lg--smoke lg-press" href="https://calendly.com/mattias-cosociety/30min">Choose a time</a>
+    </div>
+    <div class="foot__cols">
+      <div><h4>Products</h4><a href="#spaces">Existing spaces</a><a href="#spaces">Off-plan</a><a href="#studio">Co.Studio</a><a href="#platform">Platform</a></div>
+      <div><h4>Company</h4><a href="#mission">About</a><a href="#live">Live cases</a><a href="#works">How it works</a></div>
+      <div><h4>Contact</h4><a href="https://calendly.com/mattias-cosociety/30min">Book a demo</a><a href="mailto:sales@cosociety.io">sales@cosociety.io</a><a href="mailto:hello@cosociety.io">Support</a></div>
+    </div>
+  </div>
+  <hr class="hair">
+  <div class="foot__bottom">
+    <img class="foot__logo" src="assets/logo-cosociety.svg" alt="Co.Society">
+    <p>© 2026 Co.Society. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="film" id="film" hidden>
+  <div class="film__box lg lg--smoke">
+    <img src="assets/img/hero-penthouse-dusk.jpg" alt="">
+    <p>Product film goes here.</p>
+  </div>
+  <button type="button" class="film__x lg lg-press" aria-label="Close">Close</button>
+</div>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+/* Co.Society V6 · system
+   Soho Home styling (warm cream ground, Cardo serif, quiet grotesk, square images, captions under pictures)
+   with an Apple-style liquid glass material. Layout lives in site.css. */
+
+@font-face { font-family: 'Cardo'; src: url('../assets/fonts/Cardo-400-latin-ext.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Cardo'; src: url('../assets/fonts/Cardo-400-latin.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Cardo'; src: url('../assets/fonts/Cardo-700-latin-ext.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Cardo'; src: url('../assets/fonts/Cardo-700-latin.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Hanken Grotesk'; src: url('../assets/fonts/HankenGrotesk-300-latin-ext.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Hanken Grotesk'; src: url('../assets/fonts/HankenGrotesk-300-latin.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Hanken Grotesk'; src: url('../assets/fonts/HankenGrotesk-400-latin-ext.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Hanken Grotesk'; src: url('../assets/fonts/HankenGrotesk-400-latin.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Hanken Grotesk'; src: url('../assets/fonts/HankenGrotesk-500-latin-ext.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Hanken Grotesk'; src: url('../assets/fonts/HankenGrotesk-500-latin.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@property --spin { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@property --rim-a { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+
+:root {
+  /* Ground and ink. The cream stays on the warm-grey side of beige so nothing reads yellow. */
+  --cream:   #F6F1EB;   /* page ground */
+  --cream-2: #EFE8DF;   /* alternate band */
+  --beige:   #DED9D4;   /* brand beige */
+  --ink:     #16110D;   /* text, near black with brown in it */
+  --ink-2:   #5E5248;   /* secondary text on cream */
+  --ink-3:   #8E8177;   /* captions, meta */
+  --brown:   #4D4032;   /* brand brown */
+  --espresso:#100C09;   /* footer, dark grounds */
+  --black:   #010101;
+  --white:   #FFFFFF;
+  --on-img:  #FFFFFF;
+  --on-img-2: rgba(255, 255, 255, .82);
+
+  /* Bronze: hairlines, dividers, link underlines and CTA rings only. */
+  --bronze-1: #5b3f2c;
+  --bronze-2: #9a7155;
+  --bronze-3: #e9d3bf;
+  --bronze-4: #b48868;
+  --bronze-5: #6a4a35;
+  --metal: linear-gradient(100deg, var(--bronze-1) 0%, var(--bronze-2) 30%, var(--bronze-3) 48%, var(--bronze-4) 58%, var(--bronze-5) 100%);
+  --metal-ring: conic-gradient(from var(--spin), var(--bronze-1), var(--bronze-2) 18%, var(--bronze-3) 25%, var(--bronze-4) 32%, var(--bronze-5) 50%, var(--bronze-2) 75%, var(--bronze-3) 82%, var(--bronze-1));
+
+  --f-serif: "Cardo", "Times New Roman", serif;
+  --f-sans: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+
+  --pad: clamp(18px, 2.6vw, 48px);
+  --gap: clamp(10px, 1vw, 18px);
+  --ease: cubic-bezier(.2, .7, .1, 1);
+  --spring: cubic-bezier(.34, 1.4, .5, 1);
+}
+
+/* ---------- Type ---------- */
+.serif { font-family: var(--f-serif); font-weight: 400; letter-spacing: -.005em; }
+.t-hero { font: 400 clamp(42px, 5vw, 88px)/1.05 var(--f-serif); letter-spacing: -.01em; }
+.t-1 { font: 400 clamp(32px, 3vw, 52px)/1.12 var(--f-serif); letter-spacing: -.005em; }
+.t-2 { font: 400 clamp(24px, 1.9vw, 32px)/1.2 var(--f-serif); }
+.small { font-size: 13px; line-height: 1.5; }
+
+/* Underlined text link, the Soho "Shop now" pattern, with a bronze underline */
+.ulink {
+  position: relative; display: inline-flex; align-items: center; gap: 8px;
+  font: 400 14px/1 var(--f-sans); letter-spacing: .01em; text-decoration: none; color: inherit;
+  padding-bottom: 6px; white-space: nowrap;
+}
+.ulink::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
+  background: currentColor; opacity: .9; transform-origin: right; transition: transform .6s var(--ease);
+}
+.ulink--metal::after { background: var(--metal); opacity: 1; }
+.ulink:hover::after { transform: scaleX(.35); }
+.ulink .arr { width: 14px; height: 14px; transition: transform .5s var(--ease); }
+.ulink:hover .arr { transform: translateX(3px); }
+
+/* ---------- Liquid glass ----------
+   Modelled on Apple's material: almost clear, a strong blur that lifts the colour of what is
+   behind it, a bright specular rim that catches light at the top left and bottom right,
+   a soft inner glow, and (in Chromium) real refraction at the edges via an SVG displacement
+   map built per element in main.js. Three tints, chosen by what sits behind:
+     .lg          clear. Over photography. White text.
+     .lg--smoke   smoked. Over cream or busy light areas when white text must stay readable.
+     .lg--milk    milky. Over cream or pale images with ink text.
+   A faint warm cast keeps the thread to the bronze product UI. */
+.lg {
+  --lg-fill: rgba(255, 246, 238, .07);
+  --lg-blur: 14px;
+  --lg-sat: 1.9;
+  --lg-bright: 1.04;
+  --lg-r: 28px;
+  --lg-rim: rgba(255, 255, 255, .95);
+  --lg-rim-2: rgba(255, 255, 255, .5);
+  --lg-text: var(--white);
+  position: relative;
+  color: var(--lg-text);
+  border-radius: var(--lg-r);
+  background: var(--lg-fill);
+  -webkit-backdrop-filter: blur(var(--lg-blur)) saturate(var(--lg-sat)) brightness(var(--lg-bright));
+  backdrop-filter: blur(var(--lg-blur)) saturate(var(--lg-sat)) brightness(var(--lg-bright));
+  box-shadow:
+    inset 0 0 0 .5px rgba(255, 255, 255, .28),
+    inset 0 0 24px rgba(255, 255, 255, .07),
+    0 10px 30px -8px rgba(10, 6, 3, .28),
+    0 2px 6px rgba(10, 6, 3, .10);
+  isolation: isolate;
+}
+/* Specular rim: bright at top left and bottom right, fading along the sides */
+.lg::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.2px; z-index: 1;
+  background: conic-gradient(from calc(210deg + var(--rim-a)),
+    var(--lg-rim) 0deg, rgba(255, 255, 255, .08) 70deg, rgba(255, 255, 255, .04) 110deg,
+    var(--lg-rim-2) 180deg, rgba(255, 255, 255, .06) 250deg, rgba(255, 255, 255, .04) 290deg, var(--lg-rim) 360deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+/* Sheen: the light that pools in the upper half of a curved pane */
+.lg::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: -1;
+  background:
+    radial-gradient(120% 60% at 20% 0%, rgba(255, 255, 255, .22), rgba(255, 255, 255, 0) 55%),
+    linear-gradient(180deg, rgba(255, 255, 255, .10), rgba(255, 255, 255, 0) 45%, rgba(255, 255, 255, 0) 80%, rgba(255, 255, 255, .06));
+  pointer-events: none;
+}
+.lg--smoke {
+  --lg-fill: rgba(24, 18, 13, .42);
+  --lg-blur: 18px;
+  --lg-sat: 1.5;
+  --lg-bright: .9;
+  --lg-rim: rgba(255, 244, 232, .75);
+  --lg-rim-2: rgba(255, 244, 232, .32);
+}
+.lg--milk {
+  --lg-fill: rgba(255, 252, 248, .44);
+  --lg-blur: 18px;
+  --lg-sat: 1.6;
+  --lg-bright: 1.06;
+  --lg-text: var(--ink);
+  box-shadow:
+    inset 0 0 0 .5px rgba(255, 255, 255, .7),
+    inset 0 0 24px rgba(255, 255, 255, .25),
+    0 10px 30px -10px rgba(60, 40, 25, .22),
+    0 2px 6px rgba(60, 40, 25, .06);
+}
+.lg--milk::before { --lg-rim-2: rgba(140, 110, 85, .25); }
+
+/* Pressed and hovered states feel like glass flexing */
+.lg-press { transition: transform .45s var(--spring), box-shadow .4s var(--ease); }
+/* Hover: the two highlights on the glass rim glide around the edge, like light moving over a curved pane */
+.lg-press:hover { transform: none; }
+.lg-press:hover::before { --lg-rim-2: rgba(255, 255, 255, .9); animation: rimOrbit 2.4s cubic-bezier(.45, 0, .25, 1) infinite; }
+.lg-press::after { transition: opacity .6s var(--ease); }
+.lg-press:hover::after { opacity: 1.6; filter: brightness(1.25); }
+@keyframes rimOrbit { to { --rim-a: 360deg; } }
+.lg-press:active { transform: scale(.97); }
+
+/* Chromium: real refraction. main.js builds a displacement map for each pane and sets --lg-map. */
+.lg-refract .lg[style*="--lg-map"] {
+  -webkit-backdrop-filter: var(--lg-map) blur(var(--lg-blur)) saturate(var(--lg-sat)) brightness(var(--lg-bright));
+  backdrop-filter: var(--lg-map) blur(var(--lg-blur)) saturate(var(--lg-sat)) brightness(var(--lg-bright));
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .lg { --lg-fill: rgba(40, 30, 22, .72); }
+  .lg--milk { --lg-fill: rgba(250, 246, 241, .94); }
+}
+
+/* ---------- Bronze ---------- */
+.hair { height: 1px; border: 0; margin: 0; background: var(--metal); opacity: .7; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  height: 50px; padding: 0 26px; border-radius: 999px;
+  font: 500 14px/1 var(--f-sans); letter-spacing: .02em; text-decoration: none; white-space: nowrap;
+  color: var(--white); background: var(--ink);
+  isolation: isolate; transition: transform .45s var(--spring), background .4s var(--ease);
+}
+.btn .arr { width: 14px; height: 14px; transition: transform .5s var(--ease); }
+.btn:hover .arr { transform: translateX(3px); }
+.btn:active { transform: scale(.97); }
+/* Bronze ring on solid CTAs */
+.btn--ring::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px;
+  background: var(--metal-ring);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+  animation: spin 9s linear infinite; pointer-events: none;
+}
+.btn--ring:hover::before { animation-duration: 2.6s; }
+.btn.lg { background: var(--lg-fill); color: var(--lg-text); }
+@keyframes spin { to { --spin: 360deg; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .btn--ring::before { animation: none; }
+  .lg-press, .lg-press:hover { transform: none; }
+  .lg-press:hover::before { animation: none; }
+}
