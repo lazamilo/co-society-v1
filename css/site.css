@@ -650,3 +650,90 @@ button.dash__chart:hover { background: rgba(255, 255, 255, .12); }
 .banner--swarm .banner__body { color: var(--ink-2); }
 .banner--swarm .banner__cta { color: var(--ink); }
 .banner--swarm .sw__in { box-shadow: inset 0 0 0 .5px rgba(255, 255, 255, .5), 0 18px 40px -14px rgba(60, 42, 28, .35), 0 3px 8px rgba(60, 42, 28, .12); }
+
+/* ---------- Dashboard: visionOS-style glass ----------
+   One frosted window, a floating glass sidebar, recessed platters with a hairline top highlight,
+   glass capsule buttons. Text is white with vibrancy tiers (100 / 72 / 52%). */
+.lg--window {
+  --lg-fill: linear-gradient(180deg, rgba(92, 76, 62, .34), rgba(52, 41, 32, .42));
+  --lg-blur: 46px; --lg-sat: 1.7; --lg-bright: .95;
+  --lg-rim: rgba(255, 248, 240, .85); --lg-rim-2: rgba(255, 248, 240, .38);
+  box-shadow: inset 0 0 0 .5px rgba(255, 255, 255, .22), inset 0 1px 0 rgba(255, 255, 255, .28), 0 40px 90px -30px rgba(20, 12, 6, .55), 0 6px 18px rgba(20, 12, 6, .12);
+}
+.lg--pane {
+  --lg-fill: rgba(255, 250, 244, .09);
+  --lg-blur: 24px; --lg-sat: 1.4; --lg-bright: 1.05;
+  --lg-rim: rgba(255, 255, 255, .55); --lg-rim-2: rgba(255, 255, 255, .2);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .16), 0 10px 30px -12px rgba(20, 12, 6, .35);
+}
+.lg--pane::after { opacity: .45; }
+.dash { grid-template-columns: 216px 1fr; --lg-r: 34px; }
+.dash__side { margin: 12px 0 12px 12px; padding: 22px 12px 16px; border-right: 0; --lg-r: 24px; }
+.dash__logo { width: 100px; margin: 0 0 26px 12px; }
+.dash__nav { gap: 4px; }
+.dash__nav button { display: flex; align-items: center; gap: 11px; padding: 10px 12px; border-radius: 999px; font-size: 13.5px; color: rgba(255, 255, 255, .72); }
+.dash__nav svg { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; opacity: .9; }
+.dash__nav button:hover { background: rgba(255, 255, 255, .08); }
+.dash__nav button.is-on { color: #fff; background: linear-gradient(180deg, rgba(255, 255, 255, .26), rgba(255, 255, 255, .14)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .4), inset 0 0 0 .5px rgba(255, 255, 255, .25), 0 4px 14px -6px rgba(20, 12, 6, .4); }
+.dash__note { color: rgba(255, 255, 255, .52); }
+.dash__main { padding: 24px 26px 26px 22px; }
+.view { inset: 24px 26px 26px 22px; gap: 16px; }
+.dash__bar b { font-size: 26px; letter-spacing: -.01em; }
+
+/* Platters: recessed glass inside the window */
+.space, .dash__chart, .dash__meet, .kpis div {
+  border-radius: 22px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .11), rgba(255, 255, 255, .05));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .2), inset 0 0 0 .5px rgba(255, 255, 255, .1), 0 8px 24px -14px rgba(20, 12, 6, .45);
+  -webkit-backdrop-filter: blur(10px) saturate(1.3); backdrop-filter: blur(10px) saturate(1.3);
+}
+.space { padding: 7px; gap: 0; }
+.space:hover, button.dash__chart:hover { transform: none; background: linear-gradient(180deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, .08)); }
+.space img { border-radius: 16px; aspect-ratio: 16 / 9.4; }
+.space:hover img { transform: none; }
+.space > span { padding: 11px 8px 6px; }
+.space b { font-size: 13.5px; }
+.space small { color: rgba(255, 255, 255, .62); }
+.space em { top: 16px; right: 16px; background: rgba(28, 20, 14, .38); color: #fff; -webkit-backdrop-filter: blur(14px) saturate(1.6); backdrop-filter: blur(14px) saturate(1.6); box-shadow: inset 0 0 0 .5px rgba(255, 255, 255, .35), inset 0 1px 0 rgba(255, 255, 255, .3); }
+.dash__chart, .dash__meet { padding: 18px 20px; }
+.dash__chartHead b { font-size: 13.5px; }
+.dash__chartHead span { color: rgba(255, 255, 255, .52); }
+
+/* Chart */
+.dash__fig { display: flex; align-items: baseline; gap: 8px; margin: 2px 0 8px; }
+.dash__fig b { font: 400 34px/1 var(--f-serif); color: #fff; }
+.dash__fig span { color: rgba(255, 255, 255, .6); font-size: 12.5px; }
+.dash__fig em { font-style: normal; font-size: 11.5px; font-weight: 500; padding: 3px 8px; border-radius: 999px; color: #e3f0dc; background: rgba(170, 210, 160, .16); box-shadow: inset 0 0 0 .5px rgba(200, 235, 190, .3); }
+.dash__grid path { stroke: rgba(255, 255, 255, .09); stroke-width: 1; vector-effect: non-scaling-stroke; stroke-dasharray: 2 4; }
+.dash__days { display: flex; justify-content: space-between; width: 100%; margin-top: 8px; font-size: 11px; color: rgba(255, 255, 255, .45); }
+
+/* Agenda */
+.agenda { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 6px; }
+.agenda li { display: grid; grid-template-columns: 38px 1fr auto; align-items: center; gap: 12px; padding: 9px 10px; border-radius: 16px; }
+.agenda li.is-next { background: rgba(255, 255, 255, .1); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .16), inset 0 0 0 .5px rgba(255, 255, 255, .1); }
+.agenda img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1.5px rgba(255, 255, 255, .5); }
+.agenda p { margin: 0; color: #fff; font-size: 13px; line-height: 1.3; display: grid; }
+.agenda small { color: rgba(255, 255, 255, .55); font-size: 11.5px; }
+.agenda time { font-size: 12px; color: rgba(255, 255, 255, .72); font-variant-numeric: tabular-nums; }
+.dash__meet { justify-content: space-between; }
+
+/* Glass capsule buttons */
+.dash__new, .dash__join { --lg-r: 999px; --lg-fill: rgba(255, 255, 255, .16); --lg-blur: 16px; color: #fff; background: var(--lg-fill); font-weight: 500; padding: 10px 18px; }
+.dash__join { width: 100%; padding: 13px 18px; margin-top: 14px; }
+
+/* KPIs */
+.kpis div { padding: 18px 20px; }
+.kpis b { font-size: 32px; }
+
+@media (max-width: 860px) {
+  .dash { grid-template-columns: 1fr; }
+  .dash__side { margin: 10px 10px 0; padding: 8px; --lg-r: 999px; }
+  .dash__nav { gap: 2px; }
+  .dash__nav button { padding: 8px 12px; font-size: 12.5px; gap: 7px; }
+  .dash__nav svg { width: 15px; height: 15px; }
+  .dash__main { padding: 12px; }
+  .view { inset: 12px; }
+  .agenda li:nth-child(3) { display: none; }
+}
+.dash__lower--an .dash__meet { justify-content: flex-start; }
+.dash__lower--an .bars { margin-top: 14px; gap: 20px; }

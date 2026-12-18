@@ -9,8 +9,8 @@
 <link rel="preload" href="assets/fonts/Cardo-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/HankenGrotesk-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/img/loft-dark-lounge.jpg" as="image">
-<link rel="stylesheet" href="css/system.css?v=10">
-<link rel="stylesheet" href="css/site.css?v=10">
+<link rel="stylesheet" href="css/system.css?v=12">
+<link rel="stylesheet" href="css/site.css?v=12">
 </head>
 <body>
 
@@ -307,14 +307,14 @@
     </div>
     <div class="platform__stage">
       <img class="platform__bg" src="assets/img/interior-palm-living.jpg" alt="" loading="lazy" aria-hidden="true">
-      <div class="dash lg lg--smoke" id="dash">
-        <aside class="dash__side">
+      <div class="dash lg lg--window" id="dash">
+        <aside class="dash__side lg lg--pane">
           <img src="assets/logo-cosociety.svg" alt="" class="dash__logo">
           <nav class="dash__nav" aria-label="Dashboard">
-            <button type="button" data-go="spaces" class="is-on">Spaces</button>
-            <button type="button" data-go="units">Unit selector</button>
-            <button type="button" data-go="meet">Meetings</button>
-            <button type="button" data-go="analytics">Analytics</button>
+            <button type="button" data-go="spaces" class="is-on"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg><span>Spaces</span></button>
+            <button type="button" data-go="units"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><span>Unit selector</span></button>
+            <button type="button" data-go="meet"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="m16 10 5-3v10l-5-3z"/></svg><span>Meetings</span></button>
+            <button type="button" data-go="analytics"><svg viewBox="0 0 24 24"><path d="M5 20V12M12 20V5M19 20v-9"/></svg><span>Analytics</span></button>
           </nav>
           <p class="dash__note">Example data and a fictional project.</p>
         </aside>
@@ -323,7 +323,7 @@
 
           <!-- Spaces -->
           <section class="view is-on" data-view="spaces" aria-label="Spaces">
-            <div class="dash__bar"><b>Spaces</b><button type="button" class="dash__new">New space</button></div>
+            <div class="dash__bar"><b>Spaces</b><button type="button" class="dash__new lg lg-press">New space</button></div>
             <div class="dash__cards">
               <button type="button" class="space" data-go="units"><img src="assets/img/villa-concrete.webp" alt="" loading="lazy"><span><b>Villa Lindhagen</b><small>Off-plan · 4 homes · 412 visits</small></span><em>Open units</em></button>
               <button type="button" class="space" data-go="meet" data-room="1"><img src="assets/img/venue-hall.jpg" alt="" loading="lazy"><span><b>Hall Nineteen</b><small>Venue · 188 visits</small></span><em>Join live</em></button>
@@ -332,12 +332,18 @@
             <div class="dash__lower">
               <button type="button" class="dash__chart" data-go="analytics">
                 <span class="dash__chartHead"><b>Engagement</b><span>Last 30 days</span></span>
-                <svg viewBox="0 0 400 120" preserveAspectRatio="none"><defs><linearGradient id="ar" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e9d3bf" stop-opacity=".35"/><stop offset="1" stop-color="#e9d3bf" stop-opacity="0"/></linearGradient></defs><path d="M0 96 C40 90 60 70 100 74 S160 50 200 56 S260 30 300 36 S360 16 400 12 V120 H0Z" fill="url(#ar)"/><path class="dash__line" d="M0 96 C40 90 60 70 100 74 S160 50 200 56 S260 30 300 36 S360 16 400 12" fill="none" stroke="#e9d3bf" stroke-width="1.5"/></svg>
+                <span class="dash__fig"><b>1 284</b><span>visits</span><em>+18%</em></span>
+                <svg viewBox="0 0 400 120" preserveAspectRatio="none"><defs><linearGradient id="ar" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e9d3bf" stop-opacity=".35"/><stop offset="1" stop-color="#e9d3bf" stop-opacity="0"/></linearGradient></defs><g class="dash__grid"><path d="M0 30H400M0 60H400M0 90H400"/></g><path d="M0 96 C40 90 60 70 100 74 S160 50 200 56 S260 30 300 36 S360 16 400 12 V120 H0Z" fill="url(#ar)"/><path class="dash__line" d="M0 96 C40 90 60 70 100 74 S160 50 200 56 S260 30 300 36 S360 16 400 12" fill="none" stroke="#f3e6da" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+                <span class="dash__days"><span>Mar 1</span><span>Mar 8</span><span>Mar 15</span><span>Mar 22</span><span>Mar 30</span></span>
               </button>
               <div class="dash__meet">
-                <div class="dash__chartHead"><b>Next meeting</b><span>14:30</span></div>
-                <div class="dash__who"><img src="assets/img/face-marc.jpg" alt=""><p>Marc J.<br><small>Villa Lindhagen · A-201</small></p></div>
-                <button type="button" class="dash__join" data-go="meet" data-room="0">Join in 3D</button>
+                <div class="dash__chartHead"><b>Today's meetings</b><span>3 booked</span></div>
+                <ul class="agenda">
+                  <li class="is-next"><img src="assets/img/face-marc.jpg" alt=""><p>Marc J.<small>Villa Lindhagen · A-201</small></p><time>14:30</time></li>
+                  <li><img src="assets/img/cam-sara.jpg" alt=""><p>Sara L.<small>Loft 31 · Viewing</small></p><time>15:45</time></li>
+                  <li><img src="assets/img/cam-daniel.jpg" alt=""><p>Daniel K.<small>Hall Nineteen · Event walkthrough</small></p><time>17:00</time></li>
+                </ul>
+                <button type="button" class="dash__join lg lg-press" data-go="meet" data-room="0">Join Marc in 3D</button>
               </div>
             </div>
           </section>
